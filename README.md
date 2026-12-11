@@ -39,11 +39,11 @@ DATA_ROOT/
 
 ## Five-checkpoint ensemble: 
 
-For every scan \(i\), each fold model returns a softmax COVID probability \(p_{i,k}\). The script computes:
+For every scan $i$, each fold model returns a softmax COVID probability $p_{i,k}$. The script computes:
 
-\[
+$$
 \bar p_i = \frac{1}{5}\sum_{k=1}^{5}p_{i,k}
-\]
+$$
 
 The final class is COVID when \(\bar p_i \geq 0.5\), otherwise non-COVID. All main metrics (accuracy, balanced accuracy, precision, recall, F1, sensitivity, specificity, AUC, loss, confusion matrix, per-center metrics, and center-macro averages) are calculated from the **ensemble probability**. Checkpoints are loaded and evaluated one at a time to avoid holding five large models in GPU memory simultaneously. The CSV output also includes each fold's individual probability.
 
@@ -98,4 +98,4 @@ Add `--amp` for CUDA automatic mixed precision. `--num-workers` controls data-lo
 
 ## Data and Model weights
 
-Please refer to the Google Drive link: https://drive.google.com/drive/folders/10E7aFOeH3v7rjAD7w7J8nmnumNMHM6Mb?dmr=1&ec=wgc-drive-%5Bmodule%5D-goto for each model's fold-wise checkpoints, 30 test samples, and the pretrained weight and configurations for running the DINOv3-based model.
+Please refer to the Google Drive link: https://drive.google.com/drive/folders/10E7aFOeH3v7rjAD7w7J8nmnumNMHM6Mb?dmr=1&ec=wgc-drive-%5Bmodule%5D-goto for each model's fold-wise checkpoints, 30 test samples (stratified by center and class), and the pretrained weight and configurations for running the DINOv3-based model.
