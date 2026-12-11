@@ -1,4 +1,4 @@
-"""DINOv3 ViT-B/16 slice-attention architecture (copied from the supplied training script)."""
+"""DINOv3 ViT-B/16 slice-attention architecture."""
 import torch
 import torch.nn as nn
 from torch.utils.checkpoint import checkpoint

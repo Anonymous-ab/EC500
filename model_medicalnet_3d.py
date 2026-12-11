@@ -1,4 +1,4 @@
-"""MedicalNet 3D ResNet + spatial-attention architecture (copied from supplied script)."""
+"""MedicalNet 3D ResNet + spatial-attention architecture."""
 from pathlib import Path
 import torch
 import torch.nn as nn

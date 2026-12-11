@@ -1,4 +1,4 @@
-"""ResNet50 + GRU architecture (copied from the supplied baseline training script)."""
+"""ResNet50 + GRU architecture."""
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
