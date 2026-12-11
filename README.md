@@ -45,7 +45,7 @@ $$
 \bar p_i = \frac{1}{5}\sum_{k=1}^{5}p_{i,k}
 $$
 
-The final class is COVID when \(\bar p_i \geq 0.5\), otherwise non-COVID. All main metrics (accuracy, balanced accuracy, precision, recall, F1, sensitivity, specificity, AUC, loss, confusion matrix, per-center metrics, and center-macro averages) are calculated from the **ensemble probability**. Checkpoints are loaded and evaluated one at a time to avoid holding five large models in GPU memory simultaneously. The CSV output also includes each fold's individual probability.
+The final class is COVID when $\bar p_i \geq 0.5\$, otherwise non-COVID. All main metrics (accuracy, balanced accuracy, precision, recall, F1, sensitivity, specificity, AUC, loss, confusion matrix, per-center metrics, and center-macro averages) are calculated from the **ensemble probability**. Checkpoints are loaded and evaluated one at a time to avoid holding five large models in GPU memory simultaneously. The CSV output also includes each fold's individual probability.
 
 ## Run test
 
